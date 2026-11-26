@@ -1,0 +1,25 @@
+{
+  "name": "smart-environmental-monitoring-dashboard",
+  "version": "1.0.0",
+  "description": "Smart Environmental Monitoring Dashboard for Sustainable Communities",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build"
+  },
+  "keywords": [
+    "environmental-monitoring",
+    "smart-city",
+    "sustainability",
+    "air-quality",
+    "noise-monitoring",
+    "clean-energy",
+    "smart-waste",
+    "sdg11",
+    "sdg12",
+    "sdg13"
+  ],
+  "author": "Antigravity Engineering",
+  "license": "MIT"
+}
